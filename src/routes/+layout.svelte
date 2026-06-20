@@ -16,7 +16,7 @@
 </script>
 
 <svelte:head>
-  <title>ShieldIQ — Security Awareness & Human Risk Platform</title>
+  <title>ShieldIQ</title>
 </svelte:head>
 
 {#if isAuthPage}
